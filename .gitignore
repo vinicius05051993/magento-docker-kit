@@ -1,0 +1,7 @@
+.env
+src/*
+!src/.gitkeep
+docker/certs/*
+!docker/certs/.gitkeep
+.idea/
+.vscode/
