@@ -6,6 +6,52 @@ Designed for modern Magento development workflows with automated bootstrap, HTTP
 
 ---
 
+# Summary
+
+- [Features](#features)
+- [Stack](#stack)
+  - [Local Machine Requirements](#local-machine-requirements)
+  - [Dockerized Services](#dockerized-services)
+- [Supported Platforms](#supported-platforms)
+  - [Important](#important)
+- [Project Structure](#project-structure)
+- [Installation](#installation)
+  - [1. Clone repository](#1-clone-repository)
+  - [2. Prepare local environment](#2-prepare-local-environment)
+  - [3. Configure environment variables](#3-configure-environment-variables)
+  - [4. Install Magento](#4-install-magento)
+- [Access URLs](#access-urls)
+  - [Storefront](#storefront)
+  - [Admin Panel](#admin-panel)
+- [HTTPS Local Certificates](#https-local-certificates)
+- [Docker Services](#docker-services)
+  - [Nginx](#nginx)
+  - [PHP-FPM](#php-fpm)
+  - [MariaDB](#mariadb)
+  - [Redis](#redis)
+  - [OpenSearch](#opensearch)
+  - [RabbitMQ](#rabbitmq)
+- [Magento Bootstrap Flow](#magento-bootstrap-flow)
+- [Makefile Commands](#makefile-commands)
+  - [Install environment](#install-environment)
+  - [Start containers](#start-containers)
+  - [Stop containers](#stop-containers)
+  - [Restart environment](#restart-environment)
+  - [View logs](#view-logs)
+  - [Access PHP container](#access-php-container)
+  - [Reset Magento](#reset-magento)
+  - [Destroy environment](#destroy-environment)
+  - [Reindex Magento](#reindex-magento)
+  - [Flush cache](#flush-cache)
+- [PHP Configuration](#php-configuration)
+- [Performance Recommendations](#performance-recommendations)
+- [Security Notes](#security-notes)
+- [Best Practices](#best-practices)
+- [Contributing](#contributing)
+- [License](#license)
+
+---
+
 # Features
 
 - Magento 2.4 automated installation
