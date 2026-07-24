@@ -7,7 +7,7 @@ services:
 
     ports:
       - "8080:80"
-      - "8443:443"
+      - "443:443"
 
     volumes:
       - ./src:/var/www/html
@@ -26,6 +26,8 @@ services:
       args:
         UID: ${UID}
         GID: ${GID}
+        PHP_VERSION: ${PHP_VERSION}
+        COMPOSER_VERSION: ${COMPOSER_VERSION}
 
     container_name: magento-php
 
@@ -58,6 +60,7 @@ services:
       MAGENTO_ADMIN_USER: ${MAGENTO_ADMIN_USER}
       MAGENTO_ADMIN_PASSWORD: ${MAGENTO_ADMIN_PASSWORD}
       MAGENTO_BACKEND_FRONTNAME: ${MAGENTO_BACKEND_FRONTNAME}
+      MAGENTO_VERSION: ${MAGENTO_VERSION}
 
       MAGENTO_LANGUAGE: ${MAGENTO_LANGUAGE}
       MAGENTO_CURRENCY: ${MAGENTO_CURRENCY}

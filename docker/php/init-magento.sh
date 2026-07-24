@@ -56,8 +56,8 @@ if [ ! -f app/etc/env.php ]; then
         echo "Downloading Magento..."
 
         composer create-project \
-          --repository-url=https://repo.magento.com/ \
-          magento/project-community-edition .
+        --repository-url=https://repo.magento.com/ \
+        magento/project-community-edition="$MAGENTO_VERSION" .
 
     fi
 

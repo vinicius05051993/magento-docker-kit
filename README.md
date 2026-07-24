@@ -312,7 +312,7 @@ make up
 ## Storefront
 
 ```txt
-https://localhost:8443
+https://localhost
 ```
 
 ---
@@ -320,7 +320,7 @@ https://localhost:8443
 ## Admin Panel
 
 ```txt
-https://localhost:8443/painel
+https://localhost/painel
 ```
 
 ---
